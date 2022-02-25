@@ -94,7 +94,7 @@ See Outputs
  ## 5.1 Outputs
 
 **Unknown Classes**<br>
-![](https://github.com/CAST-Extend/com.castsoftware.uc.missingDotNetImports/master/UnknownDotNetClasses.pngg)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.missing.dotnet.imports/blob/main/UnknownDotNetClasses.png?raw=true)
 
 ***
 
