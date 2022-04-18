@@ -9,6 +9,10 @@ This extension is intended to create classes and interfaces that are defined in 
 
 The table below indicates the current version of the Extension and history of versions.
 
+Version: 1.0.6
+ * Date: 04/13/2022
+ * Key Notes: Refined search to account for imports with aliases
+
 Version: 1.0.5
  * Date: 04/13/2022
  * Key Notes: Minor bug fix - Only triggers search on .cs and .vb files
